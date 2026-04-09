@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plagiarism Checker</title>
+</head>
+<body>
+
+<h2>Plagiarism Checker</h2>
+
+<form action="/check" method="post">
+    <textarea name="text1" rows="6" cols="50" placeholder="Enter Text 1"></textarea><br><br>
+    <textarea name="text2" rows="6" cols="50" placeholder="Enter Text 2"></textarea><br><br>
+    <button type="submit">Check</button>
+</form>
+
+{% if result %}
+    <h3>Similarity: {{ result }}%</h3>
+{% endif %}
+
+</body>
+</html>
